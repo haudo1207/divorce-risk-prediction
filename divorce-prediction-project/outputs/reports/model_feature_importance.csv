@@ -1,0 +1,51 @@
+feature,importance
+duration_age_ratio,0.4524204931557056
+relationship_risk_score,0.4242425387476961
+infidelity_occurred,0.03467644408264359
+combined_income,0.03315951549953305
+relationship_quality_score,0.029598239181934497
+trust_score,0.025902769332486968
+marriage_duration_years,0.0
+communication_score,0.0
+cultural_background_match,0.0
+age_at_marriage,0.0
+mental_health_issues,0.0
+financial_stress_level,0.0
+conflict_frequency,0.0
+counseling_attended,0.0
+pre_marital_cohabitation,0.0
+shared_hobbies_count,0.0
+social_support,0.0
+num_children,0.0
+domestic_violence_history,0.0
+trust_communication_gap,0.0
+conflict_to_trust_ratio,0.0
+stress_to_support_ratio,0.0
+income_per_child,0.0
+stress_trust_interaction,0.0
+conflict_communication_interaction,0.0
+low_trust_flag,0.0
+low_communication_flag,0.0
+high_conflict_flag,0.0
+high_financial_stress_flag,0.0
+long_marriage_flag,0.0
+multiple_risk_events,0.0
+education_level_Bachelor,0.0
+education_level_High School,0.0
+education_level_Master,0.0
+education_level_No Formal Education,0.0
+education_level_PhD,0.0
+employment_status_Full-time,0.0
+employment_status_Homemaker,0.0
+employment_status_Part-time,0.0
+employment_status_Unemployed,0.0
+religious_compatibility_Different Religion,0.0
+religious_compatibility_Not Religious,0.0
+religious_compatibility_Same Religion,0.0
+conflict_resolution_style_Aggressive,0.0
+conflict_resolution_style_Avoidant,0.0
+conflict_resolution_style_Collaborative,0.0
+conflict_resolution_style_Passive,0.0
+marriage_type_Arranged,0.0
+marriage_type_Love,0.0
+marriage_type_Other,0.0

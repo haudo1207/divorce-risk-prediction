@@ -1,0 +1,4 @@
+Cluster,combined_income,financial_stress_level,trust_score,communication_score,conflict_frequency,marriage_duration_years,social_support,divorce_rate,sample_count
+0,60345.27,5.09,6.3,6.03,2.05,24.87,6.06,0.4067796610169492,885
+1,63794.41,7.02,6.22,6.16,1.97,5.92,6.01,0.4164600892414477,2017
+2,56730.93,3.19,5.73,5.93,2.03,5.68,5.89,0.37702573879885604,2098
